@@ -1,4 +1,4 @@
-# Welcome to Our Scientific Computing Wiki
+# Welcome to our scientific computing wiki
 
 ## Getting Started
 If you're new to scientific computing or want to learn about our best practices and recommendations, see the corresponding pages under [**Getting Started**](https://github.com/UNLV-SPFG/technical-resources/wiki/Getting-Started) in the navigation pane.
