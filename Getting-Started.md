@@ -2,7 +2,7 @@ Beginners should start here and follow the topics below in order, skipping famil
 
 # [GitHub](https://github.com/)
 1. [Create a GitHub account](https://github.com/join) if you haven't already.
-2. Once logged in, you can [_fork_](https://guides.github.com/activities/forking/) this repository, or "_repo_", by clicking the __Fork__ button in the header (usually upper-right) of [this repo](https://github.com/pfitsplus/technical-resources).
+2. Once logged in, you can [_fork_](https://guides.github.com/activities/forking/) this repository, or "_repo_", by clicking the __Fork__ button in the header (usually upper-right) of [this repo](https://github.com/pfitsplus/pfitsplus.github.io).
 Your fork is where you can make and upload changes that you can later propose to our main repo by [making a _pull request_](https://docs.github.com/en/get-started/quickstart/contributing-to-projects#making-a-pull-request).
 For more information, see [GitHub Docs](https://docs.github.com/en) on [Contributing to projects](https://docs.github.com/en/get-started/quickstart/contributing-to-projects/).
 3. For those new to the [_Git_](https://git-scm.com/) version-control system, we recommend using [GitHub Desktop](https://desktop.github.com/) (macOS and Windows only) to [_clone_](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) your forked repo to your local PC.
@@ -18,7 +18,7 @@ These local modifications can then be _staged_ as individual [_commits_](https:/
 As recommended in Step 3 above, [GitHub Desktop](https://desktop.github.com/) provides an easy-to-use, graphical interface for the vast majority of common Git commands and tasks, including cloning (`git clone`); see [Cloning and forking repositories from GitHub Desktop](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/cloning-and-forking-repositories-from-github-desktop) for more information.
 Alternatively, if you have [`git`](https://git-scm.com/) installed, you can clone your fork of this repo to your current local directory (see [`pwd`](https://en.wikipedia.org/wiki/Pwd)) via the command line interface (CLI) or terminal using,
 ```bash
-git clone https://github.com/$USER/technical-resources.git
+git clone https://github.com/$USER/pfitsplus.github.io.git
 ```
 where `$USER` is your GitHub username.
 
