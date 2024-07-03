@@ -2,7 +2,7 @@ Beginners should start here and follow the topics below in order, skipping famil
 
 # [GitHub](https://github.com/)
 1. [Create a GitHub account](https://github.com/join) if you haven't already.
-2. Once logged in, you can [_fork_](https://guides.github.com/activities/forking/) this repository, or "_repo_", by clicking the __Fork__ button in the header (usually upper-right) of [this repo](https://github.com/UNLV-SPG/technical-resources).
+2. Once logged in, you can [_fork_](https://guides.github.com/activities/forking/) this repository, or "_repo_", by clicking the __Fork__ button in the header (usually upper-right) of [this repo](https://github.com/pfitsplus/technical-resources).
 Your fork is where you can make and upload changes that you can later propose to our main repo by [making a _pull request_](https://docs.github.com/en/get-started/quickstart/contributing-to-projects#making-a-pull-request).
 For more information, see [GitHub Docs](https://docs.github.com/en) on [Contributing to projects](https://docs.github.com/en/get-started/quickstart/contributing-to-projects/).
 3. For those new to the [_Git_](https://git-scm.com/) version-control system, we recommend using [GitHub Desktop](https://desktop.github.com/) (macOS and Windows only) to [_clone_](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) your forked repo to your local PC.
@@ -38,7 +38,7 @@ Whenever new commits (e.g., scripts or other content) are added to this repo (i.
 
 # [Miniconda](https://docs.conda.io/en/latest/miniconda.html)
 We recommend using [__Miniconda__](https://docs.conda.io/en/latest/miniconda.html) (a lightweight version of [Anaconda](https://www.anaconda.com/products/individual)) to manage your Python environments and to install JupyterLab.
-Anaconda is one of the most widely used package-management solutions for Python with 1,500+ popular packages out of the box, including the most common ones used in computational courses and research at UNLV.
+Anaconda is one of the most widely used package-management solutions for Python with 1,500+ popular packages out of the box, including the most common ones used in the computational sciences.
 Below are instructions and external resources for setting up Miniconda depending on your operating system.
 
 ## Windows
