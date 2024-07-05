@@ -1,7 +1,7 @@
 # Welcome to our scientific computing wiki
 
 ## Getting Started
-If you're new to scientific computing or want to learn about our best practices and recommendations, see the corresponding pages under [**Getting Started**](https://github.com/pfitsplus/technical-resources/wiki/Getting-Started) in the navigation pane.
+If you're new to GitHub, scientific computing, or want to learn about our best practices and recommendations, see the corresponding pages under [**Getting Started**](https://github.com/pfitsplus/technical-resources/wiki/Getting-Started) in the navigation pane.
 Beginners should largely follow these pages in order.
 
 ## Advanced & Special Topics
